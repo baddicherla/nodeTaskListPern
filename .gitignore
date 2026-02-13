@@ -1,0 +1,22 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Env files
+.env
+
+# Editor and OS files
+.vscode/
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Lockfiles for other package managers
+pnpm-lock.yaml
